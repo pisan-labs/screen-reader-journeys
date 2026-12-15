@@ -14,8 +14,8 @@ describe('HintWise footer, favicon and analytics', () => {
     expect(html.split('data-site-footer')).toHaveLength(2);
     const start = html.indexOf(open);
     const markup = html.slice(start, html.indexOf(close, start) + close.length);
-    // footerHtml('screen-reader-journeys') from claude-built-apps scripts/site-footer.mjs at 5aed40c.
-    expect(sha256(markup)).toBe('e118bef7397a8d33f8f0dfb2ad57fcb79b156f25054b6343de16560da4344b42');
+    // footerHtml('screen-reader-journeys') from claude-built-apps scripts/site-footer.mjs at 40a4918 (More apps: hintwise.org).
+    expect(sha256(markup)).toBe('2eb0e0eb0d5ff123903d78e269bacbd2d9284a897a802594bd5710a0e1de467a');
     expect(start).toBeGreaterThan(html.indexOf('</main>'));
     expect(start).toBeLessThan(html.indexOf('</body>'));
   });
